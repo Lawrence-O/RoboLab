@@ -6,7 +6,7 @@ name = "robolab"
 version = "0.3.3"
 description = "A benchmark for simulation"
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11,<3.12"
 license = {text = "Apache-2.0"}
 authors = [{name = "Xuning Yang"}]
 dependencies = [
@@ -18,7 +18,7 @@ dependencies = [
     #   uv sync --extra isaac51   # IsaacLab 2.3.2.post1 / IsaacSim 5.1.0
     #   uv sync --extra isaac60   # IsaacLab 3.0 beta / IsaacSim 6.0.1 (Python 3.12)
     "torch",
-    "numpy",
+    "numpy==1.26.0",
     "gymnasium",
     # Remote inference
     "openai",
